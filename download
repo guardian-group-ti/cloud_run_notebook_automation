@@ -33,6 +33,8 @@ outputs are filed under its name, and pause/resume/delete all take the job name.
 """
 from __future__ import annotations
 
+__version__ = "0.1.0"
+
 import datetime as _dt
 import os
 import re
@@ -702,6 +704,6 @@ def list_schedules(owner_email=None, with_outputs=True):
 
 
 def show():
-    """Display the scheduling form (see nb_scheduler_ui)."""
-    from nb_scheduler_ui import SchedulerUI
+    """Display the scheduling form (see nb_scheduler.ui)."""
+    from .ui import SchedulerUI   # imported here so `import nb_scheduler` doesn't need ipywidgets loaded
     return SchedulerUI().show()
