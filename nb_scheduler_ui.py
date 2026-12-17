@@ -1,4 +1,4 @@
-"""ipywidgets form for nb_scheduler (nb_scheduler.ui): schedule notebooks and manage existing schedules.
+"""ipywidgets form for nb_scheduler: schedule notebooks and manage existing schedules.
 
 Two tabs:
   * "Schedule a notebook"  pick a notebook, say how often, then Schedule (or Run once now)
